@@ -58,7 +58,7 @@ If you are interested, email me a brief resume.
 
 ## Recent PC activities
 <!-- * APSys 2019, 2020, 2021 -->
-* 2027: NSDI, OSDI
+* 2027: NSDI, OSDI, SOSP
 * 2026: OSDI, ASPLOS, EuroSys, ATC
 * 2025: EuroSys, USENIX ATC
 * 2024: SOSP, USENIX ATC
