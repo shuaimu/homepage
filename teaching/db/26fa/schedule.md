@@ -61,9 +61,9 @@ table td:first-child {
 | Nov 11 | More Isolation Levels ([notes](notes/isolations.html))<br>[A Critique of ANSI SQL Isolation Levels](readings/si.pdf) |
 | Nov 16 | MVCC ([notes](notes/cockroachdb.html))<br>[CockroachDB: The Resilient Geo-Distributed SQL Database](readings/cockroachdb.pdf) |
 | Nov 18 | Student presentation |
-| Nov 23 | Guest Lecture (TBD) |
+| Nov 23 | Guest lecture: Formal Verification (Zihao Zhang) |
 | Nov 25 | No class (Thanksgiving break) |
-| Nov 30 | TBD |
+| Nov 30 | Project and make-up presentations |
 | Dec 02 | **Exam 3** |
 | Dec 07 | Final project poster presentations |
 
